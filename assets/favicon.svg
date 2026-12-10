@@ -1,10 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A"/>
-  <rect x="3" y="3" width="58" height="58" rx="13" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <defs>
+    <linearGradient id="bg" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13203D"/>
+      <stop offset="55%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="8" y1="2" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="13" y1="49" x2="51" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" stroke="url(#rim)" stroke-width="1.5"/>
   <!-- Crisp geometric H -->
-  <path d="M13 17H18.5V28.2H25.5V17H31V44H25.5V33.4H18.5V44H13V17Z" fill="#FFFFFF"/>
-  <!-- Crisp geometric R (evenodd counter cutout) -->
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M35 17H45C49.3 17 51.8 19.4 51.8 23.3C51.8 26.4 50 28.6 47.1 29.4L52.3 44H46.3L41.8 30.4H40.5V44H35V17ZM40.5 21.8V26H44.4C45.9 26 46.6 25.2 46.6 23.9C46.6 22.6 45.9 21.8 44.4 21.8H40.5Z" fill="#FFFFFF"/>
-  <!-- Minimal blue precision bar -->
-  <rect x="13" y="49" width="38" height="3" rx="1.5" fill="#3B82F6"/>
+  <path d="M13 17H18.5V28.2H25.5V17H31V44H25.5V33.4H18.5V44H13V17Z" fill="#F8FAFC"/>
+  <!-- Crisp geometric R -->
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M35 17H45C49.3 17 51.8 19.4 51.8 23.3C51.8 26.4 50 28.6 47.1 29.4L52.3 44H46.3L41.8 30.4H40.5V44H35V17ZM40.5 21.8V26H44.4C45.9 26 46.6 25.2 46.6 23.9C46.6 22.6 45.9 21.8 44.4 21.8H40.5Z" fill="#F8FAFC"/>
+  <!-- Electric Blue -> Cyan bar -->
+  <rect x="13" y="49" width="38" height="3.2" rx="1.6" fill="url(#accent)"/>
 </svg>

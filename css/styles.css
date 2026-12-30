@@ -477,7 +477,7 @@ p {
    ========================================================================== */
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 470px));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 28px;
 }
 
@@ -943,6 +943,7 @@ p {
     display: inline-flex;
   }
 
+  .games-grid,
   .form-row,
   .safety-bar {
     grid-template-columns: 1fr;

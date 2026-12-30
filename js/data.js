@@ -13,6 +13,12 @@ window.HR_BEAST_DATA = {
 
   games: [
     {
+      id: "heartbound-connect-balls",
+      title: "Heartbound: Connect Balls",
+      image: "assets/images/heartbound-connect-balls/feature.jpg",
+      playUrl: "https://play.google.com/store/apps/details?id=com.HRBeast.ConnectBalls"
+    },
+    {
       id: "super-sweet-cafe",
       title: "Super Sweet Cafe",
       image: "assets/images/super-sweet-cafe/feature.jpg",
